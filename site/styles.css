@@ -264,6 +264,20 @@ h1 {
   height: 0.94em;
 }
 
+.project-media {
+  margin: 15px 0 0;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--code-bg);
+}
+
+.project-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .section-title {
   margin: 54px 0 0;
   padding-top: 30px;
