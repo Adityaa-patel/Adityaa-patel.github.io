@@ -71,6 +71,20 @@ code {
   overflow-wrap: anywhere;
 }
 
+.icon-sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+  flex: none;
+  fill: currentColor;
+}
+
 .skip-link {
   position: absolute;
   left: -9999px;
@@ -139,6 +153,9 @@ code {
 }
 
 .sidebar nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--muted);
   text-decoration: none;
   width: fit-content;
@@ -230,6 +247,23 @@ h1 {
   font-size: 0.86rem;
 }
 
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.links .icon {
+  width: 0.94em;
+  height: 0.94em;
+}
+
 .section-title {
   margin: 54px 0 0;
   padding-top: 30px;
@@ -237,6 +271,12 @@ h1 {
   font-size: 1.08rem;
   font-weight: 650;
   letter-spacing: -0.012em;
+}
+
+.section-title.with-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 section > p {
